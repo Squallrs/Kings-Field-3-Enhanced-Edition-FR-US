@@ -4,11 +4,13 @@
 
 **King’s Field II (USA) · SLUS-00255**  ·  Public beta / Bêta publique  ·  v1.0.0-RC1  ·  Squallrs
 
-**Play in English with twin-stick controls.** Choose **US + options** to keep the original English text. You can use both sticks at the original turn speed, with or without a playtime counter.
+**Play in English with twin-stick controls.** Choose **English + options** to keep the original English text. You can use both sticks at the original turn speed, with or without a playtime counter.
 
-**Jouez en français, avec ou sans les améliorations.** Choisissez **Traduction seule** pour les commandes d’origine ou **Version améliorée** pour personnaliser les contrôles et le compteur de temps.
+**Jouez en français, avec ou sans les améliorations.** Choisissez **Traduction seule** pour les commandes d’origine ou **Français + options** pour personnaliser les contrôles et le compteur de temps.
 
 ## English
+
+**Already playing RC1?** Keep your image. This update adds a bilingual patcher and an English guide. The same settings produce the same game.
 
 In North America, the third King’s Field game was released as **King’s Field II**. This patch targets the original US PlayStation disc. It adds controls directly to the PS1 game and keeps the D-pad and shoulder buttons available. The French translation is optional.
 
@@ -16,20 +18,22 @@ In North America, the third King’s Field game was released as **King’s Field
 
 1. Download [**`KF3-FR.US-PS1-v1.0.0-RC1.zip`**](https://github.com/Squallrs/Kings-Field-3-Enhanced-Edition-FR-US/releases/download/v1.0.0-RC1/KF3-FR.US-PS1-v1.0.0-RC1.zip) from [the RC1 release page](https://github.com/Squallrs/Kings-Field-3-Enhanced-Edition-FR-US/releases/tag/v1.0.0-RC1). Extract the entire ZIP on Windows, including `Base` and `Modules`. The PPF alone is incomplete. GitHub’s *Source code* archives do not include the patch kit.
 2. **Back up your memory card.** Allow three free blocks for a new save and at least 600 MB of disk space for the output.
-3. Run **`Appliquer-Windows.cmd`**. The RC1 patcher is in French. Click **Parcourir…** (Browse) and select your own clean, uncompressed **King’s Field II (USA) BIN**.
-4. Select **US + options**. The default mode applies the French translation, so make sure the displayed profile starts with **US-**. Use the table below to pick at least one enhancement.
-5. Click **Créer l’image patchée** (Create patched image), select a separate output folder and wait for `Termine. BIN et CUE verifies.` The patcher creates a verified BIN/CUE pair and leaves your original file untouched.
+3. Run **`Appliquer-Windows.cmd`**. Select **English** at the top right if needed. Click **Browse…** and select your own clean, uncompressed **King’s Field II (USA) BIN**.
+4. Under **Game version**, select **English + options**. Changing the interface language keeps the selected game version. The default game is in French. Look for **Game in English** and a profile starting with **US-**, then choose at least one enhancement.
+5. Click **Create patched image**, select a separate output folder and wait for `Done. BIN and CUE verified.` The patcher creates a verified BIN/CUE pair and leaves your original file untouched.
 6. On an emulator, open the generated CUE with its BIN in the same folder. Set port 1 to DualShock and enable analog mode. On PS1 with PSIO, use a separate test folder. Start from a cold boot.
 
-| French setting | What it does |
+| Setting | What it does |
 | --- | --- |
-| **Sticks analogiques** | Move forward, back and sideways with the left stick. Turn and look up or down with the right stick. Push up to look up. Use the D-pad in menus. |
-| **Vitesse de rotation** | Horizontal turning on the D-pad and right stick. Pick ×1 for stock speed, ×1,125 for 12.5% faster or ×1,25 for 25% faster. Walking speed and vertical look speed stay unchanged. |
-| **Temps de jeu** | Adds an HH:MM:SS timer for each save slot on the load and save screens. It stops while paused. Reloading restores the time saved on the card. |
+| **Twin-stick controls** | Move forward, back and sideways with the left stick. Turn and look up or down with the right stick. Push up to look up. Use the D-pad in menus. |
+| **Turn speed** | Horizontal turning on the D-pad and right stick. Pick ×1 for stock speed, ×1.125 for 12.5% faster or ×1.25 for 25% faster. Walking speed and vertical look speed stay unchanged. |
+| **Playtime counter** | Adds an HH:MM:SS timer for each save slot on the load and save screens. It stops while paused. Reloading restores the time saved on the card. |
 
-**Just want the sticks?** Check *Sticks analogiques*, uncheck *Temps de jeu* and select *×1*. The profile should read `US-R0A1T0`. For both sticks, the timer and 12.5% faster turning, use `US-R1A1T1`.
+**Just want the sticks?** Check *Twin-stick controls*, uncheck *Playtime counter* and select *×1*. The profile should read `US-R0A1T0`. For both sticks, the timer and 12.5% faster turning, use `US-R1A1T1`.
 
-The US profile keeps the US title screen and demos. Both French modes offer the Japanese title screen and two demo sequences. Choose *Traduction seule* for French with stock controls, or *Version améliorée* for French with optional enhancements. If the graphical launcher does not open, run `Appliquer-Console.cmd`. Select **3** for *US + options*. In yes/no prompts, **O** means yes and **N** means no.
+The US profile keeps the US title screen and demos. Both French modes offer the Japanese title screen and two demo sequences. Choose *French translation only* for French with stock controls, or *French + options* for French with optional enhancements.
+
+If the window does not open, run `Appliquer-Console.cmd`. Select **2** for the English interface, then **3** for *English + options*. Answer with **Y** or **N**. See `Readme-EN.txt` for the full guide.
 
 ### Help test the patch
 
@@ -41,13 +45,15 @@ Include your setup, the output BIN **filename** and the steps to reproduce the i
 
 ## Français
 
+**Vous jouez déjà à la RC1 ?** Gardez votre image. Cette mise à jour ajoute un lanceur bilingue et un guide en anglais. À réglages identiques, le jeu reste le même.
+
 Le troisième épisode japonais est sorti aux États-Unis sous le titre **King’s Field II**. Ce patch conserve le mode NTSC américain et crée une nouvelle image BIN/CUE à partir de votre disque US.
 
 ### Choisir son édition
 
 - **Traduction seule** — 563 pages de dialogues et leur historique, menus, messages système, descriptions, équipements, magies, pancartes, bestiaire et textes des cinématiques. Les voix et les commandes d’origine sont conservées.
-- **Version améliorée** — la même traduction avec double stick, compteur par sauvegarde et rotation réglable. Chaque option peut être activée séparément.
-- **US + options** — textes, écran titre et démos américains avec au moins une amélioration au choix.
+- **Français + options** — la même traduction avec double stick, compteur par sauvegarde et rotation réglable. Chaque option peut être activée séparément.
+- **Anglais + options** — textes, écran titre et démos américains avec au moins une amélioration au choix.
 
 Les deux éditions françaises proposent l’écran titre et les deux démos japonaises en option. Le lanceur ne demande aucun disque japonais. *Morning Star*, *Blood Star* et *Flash* restent volontairement en anglais.
 
@@ -61,8 +67,8 @@ Les deux éditions françaises proposent l’écran titre et les deux démos jap
 
 1. Sous **Assets** sur la [page de la RC1](https://github.com/Squallrs/Kings-Field-3-Enhanced-Edition-FR-US/releases/tag/v1.0.0-RC1), téléchargez [**`KF3-FR.US-PS1-v1.0.0-RC1.zip`**](https://github.com/Squallrs/Kings-Field-3-Enhanced-Edition-FR-US/releases/download/v1.0.0-RC1/KF3-FR.US-PS1-v1.0.0-RC1.zip). Les archives *Source code* contiennent les fichiers du dépôt.
 2. **Faites une copie de votre carte mémoire.** Prévoyez trois blocs libres pour un nouvel emplacement et au moins 600 Mo libres pour la nouvelle image.
-3. Extrayez tout le ZIP, y compris les dossiers `Base` et `Modules`. Le PPF isolé est incomplet. Lancez `Appliquer-Windows.cmd` et sélectionnez le **BIN américain d’origine, décompressé et non modifié**. Si la fenêtre ne s’ouvre pas, utilisez `Appliquer-Console.cmd`.
-4. Choisissez vos options, cliquez sur **Créer l’image patchée** et sélectionnez un dossier de sortie distinct. Attendez la confirmation `Termine. BIN et CUE verifies.` Le fichier d’origine reste intact.
+3. Extrayez tout le ZIP, y compris les dossiers `Base` et `Modules`. Le PPF isolé est incomplet. Lancez `Appliquer-Windows.cmd`. En haut à droite, choisissez **Français** si nécessaire. Cliquez sur **Parcourir…** pour choisir le **BIN américain d’origine, décompressé et non modifié**. En mode console, lancez `Appliquer-Console.cmd` et choisissez **1** pour le français.
+4. Sous **Version du jeu**, choisissez votre édition. Les drapeaux indiquent la langue du jeu. Changer la langue du lanceur conserve vos choix. Réglez les options, cliquez sur **Créer l’image patchée** et sélectionnez un dossier de sortie distinct. Attendez la confirmation `Terminé. BIN et CUE vérifiés.` Le fichier d’origine reste intact.
 5. Sur émulateur, ouvrez le CUE généré avec son BIN à côté. Sélectionnez une DualShock au port 1 et activez le mode analogique pour les sticks. Sur PS1 avec PSIO, utilisez un dossier de test séparé. Démarrez à froid.
 
 Le fichier `KF3-RC1-JP-R1A1T1.bin` correspond au jeu **en français** avec présentation japonaise, rotation ×1,125, sticks et compteur actifs. Le fichier `Lisez-moi.txt` détaille les autres combinaisons.
@@ -81,7 +87,7 @@ Le titre d’une ancienne sauvegarde dans le BIOS passe à *KING’S FIELD 3* lo
 
 | File / Fichier | Bytes / Octets | SHA-256 |
 | --- | ---: | --- |
-| RC1 ZIP | 82 135 160 | `0705b1d4e19b635bb2caa196589dfbac1a84bba183d68f8c25c142e9bddabc28` |
+| RC1 ZIP · EN/FR | 82 143 326 | `a25eb99d8f743f09a221c0352c1277c338e7772e0ef358a8aec68bf1585aaaee` |
 | Original US BIN | 571 766 496 | `3ca3c3e03e16abd2a224eb430d6e848d3dc685d8adb4988353bb120b73635518` |
 
 Always start from your clean US BIN. No disc image or BIOS is included.  
