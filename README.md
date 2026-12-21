@@ -1,6 +1,6 @@
 # King’s Field III · PS1 twin-stick controls & French translation
 
-**[English](#english) · [Français](#français)**   |   [Download RC1 · Télécharger la RC1](https://github.com/Squallrs/Kings-Field-3-Enhanced-Edition-FR-US/releases/tag/v1.0.0-RC1)   |   [Issues · Signalements]([https://github.com/Squallrs/Kings-Field-III-FR/issues](https://github.com/Squallrs/Kings-Field-3-Enhanced-Edition-FR-US/issues))
+**[English](#english) · [Français](#français)**   |   [Download RC1 · Télécharger la RC1](https://github.com/Squallrs/Kings-Field-3-Enhanced-Edition-FR-US/releases/tag/v1.0.0-RC1)   |   [Issues · Signalements]([https://github.com/Squallrs/Kings-Field-III-FR/issues](https://github.com/Squallrs/Kings-Field-3-Enhanced-Edition-FR-US/issues)
 
 **King’s Field II (USA) · SLUS-00255**  ·  Public beta / Bêta publique  ·  v1.0.0-RC1  ·  Squallrs
 
