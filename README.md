@@ -2,7 +2,7 @@
 
 **Bêta publique · v1.0.0-RC1**  |  Projet indépendant de Squallrs
 
-[**Télécharger la RC1 sur GitHub**](https://github.com/Squallrs/Kings-Field-III-FR/releases/tag/v1.0.0-RC1) · [Signaler un problème](https://github.com/Squallrs/Kings-Field-III-FR/issues/new?title=%5BRC1%5D%20&body=%2A%2ASupport%20et%20version%2A%2A%0A%0A%0A%2A%2AProfil%20ou%20nom%20du%20BIN%20g%C3%A9n%C3%A9r%C3%A9%2A%2A%0A%0A%0A%2A%2ALieu%20ou%20menu%2A%2A%0A%0A%0A%2A%2A%C3%89tapes%20pour%20reproduire%2A%2A%0A%0A%0A%2A%2AR%C3%A9sultat%20observ%C3%A9%2A%2A%0A%0A%0A%2A%2AR%C3%A9sultat%20attendu%2A%2A%0A%0A%0A%2A%2ACapture%20facultative%2A%2A%0A) · [Voir les retours](https://github.com/Squallrs/Kings-Field-III-FR/issues)
+[**Télécharger la RC1 sur GitHub**]([https://github.com/Squallrs/Kings-Field-III-FR/releases/tag/v1.0.0-RC1](https://github.com/Squallrs/Kings-Field-3-Enhanced-Edition-FR-US/releases/tag/v1.0.0-RC1)) · [Signaler un problème](https://github.com/Squallrs/Kings-Field-III-FR/issues/new?title=%5BRC1%5D%20&body=%2A%2ASupport%20et%20version%2A%2A%0A%0A%0A%2A%2AProfil%20ou%20nom%20du%20BIN%20g%C3%A9n%C3%A9r%C3%A9%2A%2A%0A%0A%0A%2A%2ALieu%20ou%20menu%2A%2A%0A%0A%0A%2A%2A%C3%89tapes%20pour%20reproduire%2A%2A%0A%0A%0A%2A%2AR%C3%A9sultat%20observ%C3%A9%2A%2A%0A%0A%0A%2A%2AR%C3%A9sultat%20attendu%2A%2A%0A%0A%0A%2A%2ACapture%20facultative%2A%2A%0A) · [Voir les retours](https://github.com/Squallrs/Kings-Field-III-FR/issues)
 
 Le troisième épisode japonais est sorti aux États-Unis sous le titre **King’s Field II**. Ce patch se lance sous Windows et s’applique à votre propre image du disque américain **SLUS-00255**. Il crée une copie en français au format BIN/CUE et conserve le mode NTSC du jeu américain.
 
