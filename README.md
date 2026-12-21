@@ -1,4 +1,4 @@
-# King’s Field III · PS1 twin-stick controls & French translation
+# King’s Field III · PS1 twin-stick controls, Playtime & French translation
 
 **[English](#english) · [Français](#français)**   |   [**Download ZIP · Télécharger le ZIP**](https://github.com/Squallrs/Kings-Field-3-Enhanced-Edition-FR-US/releases/download/v1.0.0-RC1/KF3-FR.US-PS1-v1.0.0-RC1.zip)   |   [GitHub Release · Page de la RC1](https://github.com/Squallrs/Kings-Field-3-Enhanced-Edition-FR-US/releases/tag/v1.0.0-RC1)
 
