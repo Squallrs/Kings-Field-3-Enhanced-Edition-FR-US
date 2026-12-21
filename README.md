@@ -1,56 +1,94 @@
-# King’s Field III · Traduction française sur PlayStation
+# King’s Field III · PS1 twin-stick controls & French translation
 
-**Bêta publique · v1.0.0-RC1**  |  Projet indépendant de Squallrs
+**[English](#english) · [Français](#français)**   |   [Download RC1 · Télécharger la RC1](https://github.com/Squallrs/Kings-Field-III-FR/releases/tag/v1.0.0-RC1)   |   [Issues · Signalements](https://github.com/Squallrs/Kings-Field-III-FR/issues)
 
-Le troisième épisode japonais est sorti aux États-Unis sous le titre **King’s Field II**. Ce patch se lance sous Windows et s’applique à votre propre image du disque américain **SLUS-00255**. Il crée une copie en français au format BIN/CUE et conserve le mode NTSC du jeu américain.
+**King’s Field II (USA) · SLUS-00255**  ·  Public beta / Bêta publique  ·  v1.0.0-RC1  ·  Squallrs
 
-Dans **Assets**, choisissez **`KF3-FR-PS1-v1.0.0-RC1.zip`**. Les archives *Source code* contiennent les fichiers du dépôt. Le jeu et le BIOS ne sont pas fournis.
+**Play in English with twin-stick controls.** Choose **US + options** to keep the original English text. You can use both sticks at the original turn speed, with or without a playtime counter.
 
-## Ce que vous pouvez essayer
+**Jouez en français, avec ou sans les améliorations.** Choisissez **Traduction seule** pour les commandes d’origine ou **Version améliorée** pour personnaliser les contrôles et le compteur de temps.
 
-- **Traduction seule** — 563 pages de dialogues et leur historique, menus, messages système, descriptions, équipements, magies, pancartes, bestiaire et textes des cinématiques. Les voix d’origine et les commandes classiques sont conservées.
-- **Version améliorée** — choisissez séparément le temps de jeu par sauvegarde, les deux sticks analogiques et la vitesse de rotation horizontale. Les touches d’origine restent utilisables.
-- **Présentation japonaise** — retrouvez l’écran titre et les deux démos de King’s Field III, ou gardez la présentation américaine. Aucun disque japonais supplémentaire n’est demandé par le lanceur.
-- **US + options** — conservez les textes anglais et activez une ou plusieurs améliorations.
+## English
 
-| Réglage de la version améliorée | Fonction |
+In North America, the third King’s Field game was released as **King’s Field II**. This patch targets the original US PlayStation disc. It adds controls directly to the PS1 game and keeps the D-pad and shoulder buttons available. The French translation is optional.
+
+### Keep the game in English
+
+1. Download **`KF3-FR-PS1-v1.0.0-RC1.zip`** from [Release assets](https://github.com/Squallrs/Kings-Field-III-FR/releases/tag/v1.0.0-RC1). Extract the entire ZIP on Windows, including `Base` and `Modules`. The PPF alone is incomplete. GitHub’s *Source code* archives do not include the patch kit.
+2. **Back up your memory card.** Allow three free blocks for a new save and at least 600 MB of disk space for the output.
+3. Run **`Appliquer-Windows.cmd`**. The RC1 patcher is in French. Click **Parcourir…** (Browse) and select your own clean, uncompressed **King’s Field II (USA) BIN**.
+4. Select **US + options**. The default mode applies the French translation, so make sure the displayed profile starts with **US-**. Use the table below to pick at least one enhancement.
+5. Click **Créer l’image patchée** (Create patched image), select a separate output folder and wait for `Termine. BIN et CUE verifies.` The patcher creates a verified BIN/CUE pair and leaves your original file untouched.
+6. On an emulator, open the generated CUE with its BIN in the same folder. Set port 1 to DualShock and enable analog mode. On PS1 with PSIO, use a separate test folder. Start from a cold boot.
+
+| French setting | What it does |
 | --- | --- |
-| Stick gauche | Avancer, reculer et se déplacer latéralement |
-| Stick droit | Tourner et regarder vers le haut ou le bas, sans inversion |
-| Rotation | ×1, **×1,125 par défaut** ou ×1,25, à la croix et au stick droit |
-| Temps de jeu | Compteur HH:MM:SS dans les écrans de chargement et de sauvegarde, avec arrêt en pause |
+| **Sticks analogiques** | Move forward, back and sideways with the left stick. Turn and look up or down with the right stick. Push up to look up. Use the D-pad in menus. |
+| **Vitesse de rotation** | Horizontal turning on the D-pad and right stick. Pick ×1 for stock speed, ×1,125 for 12.5% faster or ×1,25 for 25% faster. Walking speed and vertical look speed stay unchanged. |
+| **Temps de jeu** | Adds an HH:MM:SS timer for each save slot on the load and save screens. It stops while paused. Reloading restores the time saved on the card. |
 
-## Installation sous Windows
+**Just want the sticks?** Check *Sticks analogiques*, uncheck *Temps de jeu* and select *×1*. The profile should read `US-R0A1T0`. For both sticks, the timer and 12.5% faster turning, use `US-R1A1T1`.
 
-1. **Faites une copie de votre carte mémoire** avant les essais. Prévoyez trois blocs libres pour un nouvel emplacement et au moins 600 Mo libres pour la nouvelle image.
-2. Extrayez tout le ZIP dans un même dossier. Laissez les dossiers `Base` et `Modules` à côté du lanceur. Le PPF isolé est incomplet.
-3. Lancez `Appliquer-Windows.cmd` et choisissez le **BIN américain d’origine, décompressé et non modifié**. Si la fenêtre ne s’ouvre pas, utilisez `Appliquer-Console.cmd`.
-4. Sélectionnez vos options, cliquez sur **Créer l’image patchée** et choisissez un dossier de sortie distinct. Attendez la confirmation `Termine. BIN et CUE verifies.`
-5. Sur émulateur, ouvrez le CUE généré avec son BIN à côté. Pour les sticks, sélectionnez une DualShock au port 1 et activez le mode analogique. Sur PS1 avec PSIO, gardez un dossier de test séparé. Pour un premier essai, démarrez le jeu à froid.
+The US profile keeps the US title screen and demos. Both French modes offer the Japanese title screen and two demo sequences. Choose *Traduction seule* for French with stock controls, or *Version améliorée* for French with optional enhancements. If the graphical launcher does not open, run `Appliquer-Console.cmd`. Select **3** for *US + options*. In yes/no prompts, **O** means yes and **N** means no.
 
-Le nom du fichier indique les choix. Par exemple, `KF3-RC1-JP-R1A1T1.bin` correspond au jeu **en français** avec présentation japonaise, rotation ×1,125, sticks et compteur actifs. Le fichier `Lisez-moi.txt` du kit détaille les autres combinaisons.
+### Help test the patch
 
-## Participer au test
+RC1 has been tested in selected scenarios on PCSX-ReARMed. Earlier builds also ran on PS1 with PSIO and on Verdite3. Reports on RC1 itself are welcome, especially from original hardware. This release has yet to be verified across the entire game.
 
-La RC1 a fait l’objet d’essais sur PCSX-ReARMed. Des versions antérieures ont aussi tourné sur PS1 avec PSIO et sur Verdite3. Les retours sur cette RC1 sont particulièrement utiles sur ces deux supports et sur le lanceur Windows. Pour un premier essai sur Verdite3, privilégiez **Traduction seule**.
+[Report an issue in English](https://github.com/Squallrs/Kings-Field-III-FR/issues/new?title=%5BRC1%5D%20&body=%2A%2ASystem%20and%20version%2A%2A%0A%0A%0A%2A%2AProfile%20or%20output%20BIN%20filename%2A%2A%0A%0A%0A%2A%2ALocation%20or%20menu%2A%2A%0A%0A%0A%2A%2ASteps%20to%20reproduce%2A%2A%0A%0A%0A%2A%2AWhat%20happened%2A%2A%0A%0A%0A%2A%2AWhat%20you%20expected%2A%2A%0A%0A%0A%2A%2AScreenshot%20%28optional%29%2A%2A%0A) · [Check existing reports](https://github.com/Squallrs/Kings-Field-III-FR/issues)
 
-Même dix minutes de jeu peuvent aider. Essayez un dialogue puis son historique, un panneau, le menu d’équipement ou une sauvegarde suivie d’un redémarrage. Un retour sur une zone avancée est aussi très utile.
+Include your setup, the output BIN **filename** and the steps to reproduce the issue. If the launcher failed, include your Windows version and the exact message. Keep disc images, BIOS files and memory card files private. Writing a save with the timer disabled may discard the seconds recorded by the timer.
 
-- Vérifiez d’abord les [signalements existants](https://github.com/Squallrs/Kings-Field-III-FR/issues). Ouvrez ensuite un ticket par problème.
-- Précisez le support et sa version, le **nom du BIN généré**, le lieu, les étapes et le résultat observé. En cas d’échec avant la création du BIN, indiquez la version de Windows et le message exact.
-- Une capture ou une photo de l’écran aide beaucoup. Masquez vos informations personnelles. Ne joignez ni image disque, ni BIOS, ni carte mémoire. Pour les révélations sur l’histoire, indiquez « spoiler » dans le titre sans y révéler la scène.
+## Français
 
-Les noms *Morning Star*, *Blood Star* et *Flash* restent volontairement en anglais. Le titre d’une ancienne sauvegarde dans le BIOS passe à *KING’S FIELD 3* lors de sa réécriture en français. Écrire ensuite avec une édition sans compteur peut faire perdre la précision en secondes.
+Le troisième épisode japonais est sorti aux États-Unis sous le titre **King’s Field II**. Ce patch conserve le mode NTSC américain et crée une nouvelle image BIN/CUE à partir de votre disque US.
 
-## Vérifier les fichiers
+### Choisir son édition
 
-| Fichier | Taille en octets | SHA-256 |
+- **Traduction seule** — 563 pages de dialogues et leur historique, menus, messages système, descriptions, équipements, magies, pancartes, bestiaire et textes des cinématiques. Les voix et les commandes d’origine sont conservées.
+- **Version améliorée** — la même traduction avec double stick, compteur par sauvegarde et rotation réglable. Chaque option peut être activée séparément.
+- **US + options** — textes, écran titre et démos américains avec au moins une amélioration au choix.
+
+Les deux éditions françaises proposent l’écran titre et les deux démos japonaises en option. Le lanceur ne demande aucun disque japonais. *Morning Star*, *Blood Star* et *Flash* restent volontairement en anglais.
+
+| Réglage | Fonction |
+| --- | --- |
+| **Sticks analogiques** | Stick gauche pour avancer, reculer et se déplacer latéralement. Stick droit pour tourner et regarder en haut ou en bas, sans inversion. La croix et les gâchettes restent disponibles. |
+| **Vitesse de rotation** | Rotation horizontale à la croix et au stick droit. ×1 pour la vitesse d’origine, **×1,125 par défaut** en version améliorée ou ×1,25. La marche et la visée verticale restent inchangées. |
+| **Temps de jeu** | Compteur HH:MM:SS par emplacement dans les écrans de chargement et de sauvegarde. Il s’arrête en pause et reprend la durée enregistrée lors du chargement. |
+
+### Installation sous Windows
+
+1. Sous **Assets** sur la [page de la RC1](https://github.com/Squallrs/Kings-Field-III-FR/releases/tag/v1.0.0-RC1), téléchargez **`KF3-FR-PS1-v1.0.0-RC1.zip`**. Les archives *Source code* contiennent les fichiers du dépôt.
+2. **Faites une copie de votre carte mémoire.** Prévoyez trois blocs libres pour un nouvel emplacement et au moins 600 Mo libres pour la nouvelle image.
+3. Extrayez tout le ZIP, y compris les dossiers `Base` et `Modules`. Le PPF isolé est incomplet. Lancez `Appliquer-Windows.cmd` et sélectionnez le **BIN américain d’origine, décompressé et non modifié**. Si la fenêtre ne s’ouvre pas, utilisez `Appliquer-Console.cmd`.
+4. Choisissez vos options, cliquez sur **Créer l’image patchée** et sélectionnez un dossier de sortie distinct. Attendez la confirmation `Termine. BIN et CUE verifies.` Le fichier d’origine reste intact.
+5. Sur émulateur, ouvrez le CUE généré avec son BIN à côté. Sélectionnez une DualShock au port 1 et activez le mode analogique pour les sticks. Sur PS1 avec PSIO, utilisez un dossier de test séparé. Démarrez à froid.
+
+Le fichier `KF3-RC1-JP-R1A1T1.bin` correspond au jeu **en français** avec présentation japonaise, rotation ×1,125, sticks et compteur actifs. Le fichier `Lisez-moi.txt` détaille les autres combinaisons.
+
+### Participer au test
+
+La RC1 a fait l’objet d’essais ciblés sur PCSX-ReARMed. Des versions antérieures ont aussi tourné sur PS1 avec PSIO et sur Verdite3. Pour cette bêta, les retours sur le lanceur Windows et les essais sur console sont particulièrement utiles. Sur Verdite3, commencez de préférence par **Traduction seule**.
+
+[Signaler un problème en français](https://github.com/Squallrs/Kings-Field-III-FR/issues/new?title=%5BRC1%5D%20&body=%2A%2ASupport%20et%20version%2A%2A%0A%0A%0A%2A%2AProfil%20ou%20nom%20du%20BIN%20g%C3%A9n%C3%A9r%C3%A9%2A%2A%0A%0A%0A%2A%2ALieu%20ou%20menu%2A%2A%0A%0A%0A%2A%2A%C3%89tapes%20pour%20reproduire%2A%2A%0A%0A%0A%2A%2AR%C3%A9sultat%20observ%C3%A9%2A%2A%0A%0A%0A%2A%2AR%C3%A9sultat%20attendu%2A%2A%0A%0A%0A%2A%2ACapture%20facultative%2A%2A%0A) · [Voir les retours](https://github.com/Squallrs/Kings-Field-III-FR/issues)
+
+Même dix minutes de jeu peuvent aider. Essayez un dialogue et son historique, un panneau ou une sauvegarde suivie d’un redémarrage. Mentionnez votre configuration et le **nom du BIN généré**. En cas d’échec du lanceur, précisez la version de Windows et le message exact. Une photo du problème est utile. Ne joignez ni image disque, ni BIOS, ni carte mémoire.
+
+Le titre d’une ancienne sauvegarde dans le BIOS passe à *KING’S FIELD 3* lors de sa réécriture en français. Écrire ensuite avec une édition sans compteur peut faire perdre la précision en secondes.
+
+## File checks · Vérification des fichiers
+
+| File / Fichier | Bytes / Octets | SHA-256 |
 | --- | ---: | --- |
-| ZIP de la RC1 | 82 135 160 | `0705b1d4e19b635bb2caa196589dfbac1a84bba183d68f8c25c142e9bddabc28` |
-| BIN US original | 571 766 496 | `3ca3c3e03e16abd2a224eb430d6e848d3dc685d8adb4988353bb120b73635518` |
+| RC1 ZIP | 82 135 160 | `0705b1d4e19b635bb2caa196589dfbac1a84bba183d68f8c25c142e9bddabc28` |
+| Original US BIN | 571 766 496 | `3ca3c3e03e16abd2a224eb430d6e848d3dc685d8adb4988353bb120b73635518` |
 
-Le lanceur vérifie le BIN d’origine et l’image créée. Pour une nouvelle version du patch, repartez toujours du disque US d’origine.
+Always start from your clean US BIN. No disc image or BIOS is included.  
+Repartez toujours de votre BIN US d’origine. Aucune image disque ni aucun BIOS ne sont fournis.
 
-## Crédits
+## Credits · Crédits
 
-Jeu original de FromSoftware. Projet amateur gratuit et non officiel piloté par **Squallrs**. La traduction et le développement des outils ont bénéficié de l’aide de ChatGPT. Squallrs a revu le lexique et testé le projet en jeu. La validation de l’ensemble de l’aventure se poursuit avec les joueurs.
+Original game by FromSoftware. **Squallrs** led this free, unofficial project, reviewed the terminology and playtested the game. ChatGPT assisted with translation and development.
+
+Jeu original de FromSoftware. Projet amateur gratuit et non officiel piloté par **Squallrs**, qui a revu le lexique et testé le projet en jeu. Traduction et développement avec l’aide de ChatGPT.
