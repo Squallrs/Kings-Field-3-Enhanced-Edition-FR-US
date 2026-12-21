@@ -1,6 +1,6 @@
 # King’s Field III · PS1 twin-stick controls & French translation
 
-**[English](#english) · [Français](#français)**   |   [Download RC1 · Télécharger la RC1](https://github.com/Squallrs/Kings-Field-3-Enhanced-Edition-FR-US/releases/tag/v1.0.0-RC1)   
+**[English](#english) · [Français](#français)**   |   [**Download ZIP · Télécharger le ZIP**](https://github.com/Squallrs/Kings-Field-3-Enhanced-Edition-FR-US/releases/download/v1.0.0-RC1/KF3-FR.US-PS1-v1.0.0-RC1.zip)   |   [GitHub Release · Page de la RC1](https://github.com/Squallrs/Kings-Field-3-Enhanced-Edition-FR-US/releases/tag/v1.0.0-RC1)
 
 **King’s Field II (USA) · SLUS-00255**  ·  Public beta / Bêta publique  ·  v1.0.0-RC1  ·  Squallrs
 
@@ -14,7 +14,7 @@ In North America, the third King’s Field game was released as **King’s Field
 
 ### Keep the game in English
 
-1. Download **`KF3-FR-PS1-v1.0.0-RC1.zip`** from [Release assets](https://github.com/Squallrs/Kings-Field-III-FR/releases/tag/v1.0.0-RC1). Extract the entire ZIP on Windows, including `Base` and `Modules`. The PPF alone is incomplete. GitHub’s *Source code* archives do not include the patch kit.
+1. Download [**`KF3-FR.US-PS1-v1.0.0-RC1.zip`**](https://github.com/Squallrs/Kings-Field-3-Enhanced-Edition-FR-US/releases/download/v1.0.0-RC1/KF3-FR.US-PS1-v1.0.0-RC1.zip) from [the RC1 release page](https://github.com/Squallrs/Kings-Field-3-Enhanced-Edition-FR-US/releases/tag/v1.0.0-RC1). Extract the entire ZIP on Windows, including `Base` and `Modules`. The PPF alone is incomplete. GitHub’s *Source code* archives do not include the patch kit.
 2. **Back up your memory card.** Allow three free blocks for a new save and at least 600 MB of disk space for the output.
 3. Run **`Appliquer-Windows.cmd`**. The RC1 patcher is in French. Click **Parcourir…** (Browse) and select your own clean, uncompressed **King’s Field II (USA) BIN**.
 4. Select **US + options**. The default mode applies the French translation, so make sure the displayed profile starts with **US-**. Use the table below to pick at least one enhancement.
@@ -35,7 +35,7 @@ The US profile keeps the US title screen and demos. Both French modes offer the 
 
 RC1 has been tested in selected scenarios on PCSX-ReARMed. Earlier builds also ran on PS1 with PSIO and on Verdite3. Reports on RC1 itself are welcome, especially from original hardware. This release has yet to be verified across the entire game.
 
-[Report an issue in English](https://github.com/Squallrs/Kings-Field-III-FR/issues/new?title=%5BRC1%5D%20&body=%2A%2ASystem%20and%20version%2A%2A%0A%0A%0A%2A%2AProfile%20or%20output%20BIN%20filename%2A%2A%0A%0A%0A%2A%2ALocation%20or%20menu%2A%2A%0A%0A%0A%2A%2ASteps%20to%20reproduce%2A%2A%0A%0A%0A%2A%2AWhat%20happened%2A%2A%0A%0A%0A%2A%2AWhat%20you%20expected%2A%2A%0A%0A%0A%2A%2AScreenshot%20%28optional%29%2A%2A%0A) · [Check existing reports](https://github.com/Squallrs/Kings-Field-III-FR/issues)
+[Report an issue in English](https://github.com/Squallrs/Kings-Field-3-Enhanced-Edition-FR-US/issues/new?title=%5BRC1%5D%20&body=%2A%2ASystem%20and%20version%2A%2A%0A%0A%0A%2A%2AProfile%20or%20output%20BIN%20filename%2A%2A%0A%0A%0A%2A%2ALocation%20or%20menu%2A%2A%0A%0A%0A%2A%2ASteps%20to%20reproduce%2A%2A%0A%0A%0A%2A%2AWhat%20happened%2A%2A%0A%0A%0A%2A%2AWhat%20you%20expected%2A%2A%0A%0A%0A%2A%2AScreenshot%20%28optional%29%2A%2A%0A) · [Check existing reports](https://github.com/Squallrs/Kings-Field-3-Enhanced-Edition-FR-US/issues)
 
 Include your setup, the output BIN **filename** and the steps to reproduce the issue. If the launcher failed, include your Windows version and the exact message. Keep disc images, BIOS files and memory card files private. Writing a save with the timer disabled may discard the seconds recorded by the timer.
 
@@ -59,7 +59,7 @@ Les deux éditions françaises proposent l’écran titre et les deux démos jap
 
 ### Installation sous Windows
 
-1. Sous **Assets** sur la [page de la RC1](https://github.com/Squallrs/Kings-Field-III-FR/releases/tag/v1.0.0-RC1), téléchargez **`KF3-FR-PS1-v1.0.0-RC1.zip`**. Les archives *Source code* contiennent les fichiers du dépôt.
+1. Sous **Assets** sur la [page de la RC1](https://github.com/Squallrs/Kings-Field-3-Enhanced-Edition-FR-US/releases/tag/v1.0.0-RC1), téléchargez [**`KF3-FR.US-PS1-v1.0.0-RC1.zip`**](https://github.com/Squallrs/Kings-Field-3-Enhanced-Edition-FR-US/releases/download/v1.0.0-RC1/KF3-FR.US-PS1-v1.0.0-RC1.zip). Les archives *Source code* contiennent les fichiers du dépôt.
 2. **Faites une copie de votre carte mémoire.** Prévoyez trois blocs libres pour un nouvel emplacement et au moins 600 Mo libres pour la nouvelle image.
 3. Extrayez tout le ZIP, y compris les dossiers `Base` et `Modules`. Le PPF isolé est incomplet. Lancez `Appliquer-Windows.cmd` et sélectionnez le **BIN américain d’origine, décompressé et non modifié**. Si la fenêtre ne s’ouvre pas, utilisez `Appliquer-Console.cmd`.
 4. Choisissez vos options, cliquez sur **Créer l’image patchée** et sélectionnez un dossier de sortie distinct. Attendez la confirmation `Termine. BIN et CUE verifies.` Le fichier d’origine reste intact.
@@ -71,7 +71,7 @@ Le fichier `KF3-RC1-JP-R1A1T1.bin` correspond au jeu **en français** avec prés
 
 La RC1 a fait l’objet d’essais ciblés sur PCSX-ReARMed. Des versions antérieures ont aussi tourné sur PS1 avec PSIO et sur Verdite3. Pour cette bêta, les retours sur le lanceur Windows et les essais sur console sont particulièrement utiles. Sur Verdite3, commencez de préférence par **Traduction seule**.
 
-[Signaler un problème en français](https://github.com/Squallrs/Kings-Field-III-FR/issues/new?title=%5BRC1%5D%20&body=%2A%2ASupport%20et%20version%2A%2A%0A%0A%0A%2A%2AProfil%20ou%20nom%20du%20BIN%20g%C3%A9n%C3%A9r%C3%A9%2A%2A%0A%0A%0A%2A%2ALieu%20ou%20menu%2A%2A%0A%0A%0A%2A%2A%C3%89tapes%20pour%20reproduire%2A%2A%0A%0A%0A%2A%2AR%C3%A9sultat%20observ%C3%A9%2A%2A%0A%0A%0A%2A%2AR%C3%A9sultat%20attendu%2A%2A%0A%0A%0A%2A%2ACapture%20facultative%2A%2A%0A) · [Voir les retours](https://github.com/Squallrs/Kings-Field-III-FR/issues)
+[Signaler un problème en français](https://github.com/Squallrs/Kings-Field-3-Enhanced-Edition-FR-US/issues/new?title=%5BRC1%5D%20&body=%2A%2ASupport%20et%20version%2A%2A%0A%0A%0A%2A%2AProfil%20ou%20nom%20du%20BIN%20g%C3%A9n%C3%A9r%C3%A9%2A%2A%0A%0A%0A%2A%2ALieu%20ou%20menu%2A%2A%0A%0A%0A%2A%2A%C3%89tapes%20pour%20reproduire%2A%2A%0A%0A%0A%2A%2AR%C3%A9sultat%20observ%C3%A9%2A%2A%0A%0A%0A%2A%2AR%C3%A9sultat%20attendu%2A%2A%0A%0A%0A%2A%2ACapture%20facultative%2A%2A%0A) · [Voir les retours](https://github.com/Squallrs/Kings-Field-3-Enhanced-Edition-FR-US/issues)
 
 Même dix minutes de jeu peuvent aider. Essayez un dialogue et son historique, un panneau ou une sauvegarde suivie d’un redémarrage. Mentionnez votre configuration et le **nom du BIN généré**. En cas d’échec du lanceur, précisez la version de Windows et le message exact. Une photo du problème est utile. Ne joignez ni image disque, ni BIOS, ni carte mémoire.
 
